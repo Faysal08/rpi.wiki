@@ -19,3 +19,6 @@ By default the Raspberry Pi uses the serial port for this “console” login an
 you will see something like:
 
 > dwc_otg.lpm_enable=0 console=serial0,115200 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline fsck.repair=yes root wait
+
+
+remove the line: console=serial0,115200 and save and reboot for changes to take effect.
