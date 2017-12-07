@@ -11,7 +11,7 @@ By default the Raspberry Pi uses the serial port for this “console” login an
 
 
 ### You also need to remove the console from the cmdline.txt. If you edit this with:
-   $ sudo nano /boot/cmdline.txt
+    $ sudo nano /boot/cmdline.txt
 
 
 
