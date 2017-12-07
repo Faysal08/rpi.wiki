@@ -11,8 +11,11 @@ By default the Raspberry Pi uses the serial port for this “console” login an
 
 
 ### You also need to remove the console from the cmdline.txt. If you edit this with:
+   $ sudo nano /boot/cmdline.txt
 
 
 
+
+you will see something like:
 
 > dwc_otg.lpm_enable=0 console=serial0,115200 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline fsck.repair=yes root wait
