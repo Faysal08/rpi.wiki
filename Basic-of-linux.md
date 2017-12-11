@@ -1,0 +1,1 @@
+[Follow This Link](http://linuxcommand.org/lc3_learning_the_shell.php)
